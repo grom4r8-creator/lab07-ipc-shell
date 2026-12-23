@@ -1,0 +1,18 @@
+# Compiled programs
+/labs/lab07-ipc-shell/pipe_basic
+/labs/lab07-ipc-shell/pipe_processes
+/labs/lab07-ipc-shell/pipe_no_close
+/labs/lab07-ipc-shell/dup2_output
+/labs/lab07-ipc-shell/redirect_exec
+/labs/lab07-ipc-shell/pipeline
+/labs/lab07-ipc-shell/signal_int
+/labs/lab07-ipc-shell/signal_parent_child
+/labs/lab07-ipc-shell/mini_shell
+
+# Temporary experiment output
+/labs/lab07-ipc-shell/redirected.txt
+/labs/lab07-ipc-shell/ls-output.txt
+/labs/lab07-ipc-shell/sigkill-test.log
+/labs/lab07-ipc-shell/core
+/labs/lab07-ipc-shell/core.*
+/labs/lab07-ipc-shell/trace.txt

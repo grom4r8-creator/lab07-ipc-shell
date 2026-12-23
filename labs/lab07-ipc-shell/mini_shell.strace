@@ -1,0 +1,491 @@
+17859 execve("./mini_shell", ["./mini_shell"], 0x7fffc3dda9b8 /* 93 vars */) = 0
+17859 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+17859 close(3)                          = 0
+17859 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+17859 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0"..., 832) = 832
+17859 close(3)                          = 0
+17859 write(1, "myshell> ", 9)          = 9
+17859 read(0, "echo trace-test > trace.txt\n", 1024) = 28
+17859 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7b39fcbbba10) = 17944
+17859 wait4(17944,  <unfinished ...>
+17944 openat(AT_FDCWD, "trace.txt", O_WRONLY|O_CREAT|O_TRUNC, 0644) = 3
+17944 dup2(3, 1)                        = 1
+17944 close(3)                          = 0
+17944 execve("/vscode/bin/linux-x64/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/bin/remote-cli/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/home/codespace/.local/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/rubies/current/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/home/codespace/.dotnet/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/home/codespace/nvm/current/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/home/codespace/.php/current/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/home/codespace/.python/current/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/home/codespace/java/current/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/home/codespace/.ruby/current/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/home/codespace/.local/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/python/current/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/py-utils/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/jupyter/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/oryx/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/go/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/go/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/sdkman/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/sdkman/candidates/java/current/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/sdkman/candidates/gradle/current/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/sdkman/candidates/maven/current/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/sdkman/candidates/ant/current/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/share/rbenv/shims/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/share/rbenv/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/rubies/current/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/php/current/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/opt/conda/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/share/nvm/versions/node/v24.22.2/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/hugo/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/sbin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/local/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/sbin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17944 execve("/usr/bin/echo", ["echo", "trace-test"], 0x7ffdd0f0a088 /* 93 vars */) = 0
+17944 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+17944 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0"..., 832) = 832
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3
+17944 read(3, "# Locale name alias data base.\n#"..., 4096) = 2996
+17944 read(3, "", 4096)                 = 0
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17944 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+17944 close(3)                          = 0
+17944 write(1, "trace-test\n", 11)      = 11
+17944 close(1)                          = 0
+17944 close(2)                          = 0
+17944 exit_group(0)                     = ?
+17944 +++ exited with 0 +++
+17859 <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 17944
+17859 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=17944, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+17859 write(1, "myshell> ", 9)          = 9
+17859 read(0, "cat trace.txt\n", 1024)  = 14
+17859 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7b39fcbbba10) = 17945
+17859 wait4(17945,  <unfinished ...>
+17945 execve("/vscode/bin/linux-x64/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/bin/remote-cli/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/home/codespace/.local/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/rubies/current/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/home/codespace/.dotnet/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/home/codespace/nvm/current/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/home/codespace/.php/current/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/home/codespace/.python/current/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/home/codespace/java/current/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/home/codespace/.ruby/current/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/home/codespace/.local/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/python/current/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/py-utils/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/jupyter/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/oryx/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/go/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/go/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/sdkman/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/sdkman/candidates/java/current/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/sdkman/candidates/gradle/current/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/sdkman/candidates/maven/current/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/sdkman/candidates/ant/current/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/share/rbenv/shims/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/share/rbenv/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/rubies/current/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/php/current/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/opt/conda/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/share/nvm/versions/node/v24.22.2/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/hugo/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/sbin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/local/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/sbin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17945 execve("/usr/bin/cat", ["cat", "trace.txt"], 0x7ffdd0f0a088 /* 93 vars */) = 0
+17945 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+17945 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0"..., 832) = 832
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3
+17945 read(3, "# Locale name alias data base.\n#"..., 4096) = 2996
+17945 read(3, "", 4096)                 = 0
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17945 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+17945 close(3)                          = 0
+17945 openat(AT_FDCWD, "trace.txt", O_RDONLY) = 3
+17945 read(3, "trace-test\n", 131072)   = 11
+17945 write(1, "trace-test\n", 11)      = 11
+17945 read(3, "", 131072)               = 0
+17945 close(3)                          = 0
+17945 close(1)                          = 0
+17945 close(2)                          = 0
+17945 exit_group(0)                     = ?
+17945 +++ exited with 0 +++
+17859 <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 17945
+17859 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=17945, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+17859 write(1, "myshell> ", 9)          = 9
+17859 read(0, "ls -l | wc -l\n", 1024)  = 14
+17859 pipe2([3, 4], 0)                  = 0
+17859 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7b39fcbbba10) = 17946
+17859 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7b39fcbbba10) = 17947
+17859 close(3)                          = 0
+17946 close(3 <unfinished ...>
+17859 close(4 <unfinished ...>
+17946 <... close resumed>)              = 0
+17859 <... close resumed>)              = 0
+17947 close(4 <unfinished ...>
+17946 dup2(4, 1 <unfinished ...>
+17859 wait4(17946,  <unfinished ...>
+17947 <... close resumed>)              = 0
+17947 dup2(3, 0 <unfinished ...>
+17946 <... dup2 resumed>)               = 1
+17947 <... dup2 resumed>)               = 0
+17946 close(4 <unfinished ...>
+17947 close(3 <unfinished ...>
+17946 <... close resumed>)              = 0
+17947 <... close resumed>)              = 0
+17946 execve("/vscode/bin/linux-x64/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/bin/remote-cli/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 execve("/vscode/bin/linux-x64/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/bin/remote-cli/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 execve("/home/codespace/.local/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17946 execve("/home/codespace/.local/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/rubies/current/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17946 execve("/usr/local/rubies/current/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 execve("/home/codespace/.dotnet/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17946 execve("/home/codespace/.dotnet/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 execve("/home/codespace/nvm/current/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17946 execve("/home/codespace/nvm/current/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 execve("/home/codespace/.php/current/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 execve("/home/codespace/.php/current/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 execve("/home/codespace/.python/current/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 execve("/home/codespace/java/current/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 execve("/home/codespace/.python/current/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 execve("/home/codespace/.ruby/current/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/home/codespace/.local/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/python/current/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 execve("/home/codespace/java/current/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 execve("/usr/local/py-utils/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/jupyter/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/oryx/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/go/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/go/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/sdkman/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 execve("/home/codespace/.ruby/current/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 execve("/usr/local/sdkman/candidates/java/current/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/sdkman/candidates/gradle/current/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/sdkman/candidates/maven/current/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/sdkman/candidates/ant/current/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/share/rbenv/shims/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/share/rbenv/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/rubies/current/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/php/current/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/opt/conda/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/share/nvm/versions/node/v24.22.2/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/hugo/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/sbin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 execve("/usr/local/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 execve("/home/codespace/.local/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 execve("/usr/sbin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 execve("/usr/bin/wc", ["wc", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17946 execve("/usr/local/python/current/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 <... execve resumed>)             = 0
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17946 execve("/usr/local/py-utils/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+17946 execve("/usr/local/jupyter/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 <... openat resumed>)             = 3
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 close(3)                          = 0
+17947 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+17946 execve("/usr/local/oryx/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0"..., 832) = 832
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17946 execve("/usr/local/go/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 close(3)                          = 0
+17946 execve("/go/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 execve("/usr/local/sdkman/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 execve("/usr/local/sdkman/candidates/java/current/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 execve("/usr/local/sdkman/candidates/gradle/current/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17946 execve("/usr/local/sdkman/candidates/maven/current/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC <unfinished ...>
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 <... openat resumed>)             = 3
+17946 execve("/usr/local/sdkman/candidates/ant/current/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 close(3)                          = 0
+17947 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC <unfinished ...>
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 <... openat resumed>)             = 3
+17946 execve("/usr/local/share/rbenv/shims/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 read(3, "# Locale name alias data base.\n#"..., 4096) = 2996
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 read(3, "", 4096)                 = 0
+17947 close(3 <unfinished ...>
+17946 execve("/usr/local/share/rbenv/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 <... close resumed>)              = 0
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC <unfinished ...>
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 <... openat resumed>)             = -1 ENOENT (No such file or directory)
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC <unfinished ...>
+17946 execve("/usr/local/rubies/current/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 <... openat resumed>)             = 3
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 close(3)                          = 0
+17946 execve("/usr/local/php/current/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17946 execve("/opt/conda/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 close(3)                          = 0
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 execve("/usr/local/share/nvm/versions/node/v24.22.2/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17946 execve("/usr/local/hugo/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 close(3)                          = 0
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
+17946 execve("/usr/local/sbin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 close(3)                          = 0
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC <unfinished ...>
+17946 execve("/usr/local/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 <... openat resumed>)             = -1 ENOENT (No such file or directory)
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC <unfinished ...>
+17946 <... execve resumed>)             = -1 ENOENT (No such file or directory)
+17947 <... openat resumed>)             = 3
+17946 execve("/usr/sbin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */) = -1 ENOENT (No such file or directory)
+17947 close(3)                          = 0
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC <unfinished ...>
+17946 execve("/usr/bin/ls", ["ls", "-l"], 0x7ffdd0f0a088 /* 93 vars */ <unfinished ...>
+17947 <... openat resumed>)             = -1 ENOENT (No such file or directory)
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3
+17947 close(3)                          = 0
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
+17947 close(3)                          = 0
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
+17946 <... execve resumed>)             = 0
+17947 <... openat resumed>)             = -1 ENOENT (No such file or directory)
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+17947 close(3)                          = 0
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+17946 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+17947 close(3)                          = 0
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libselinux.so.1", O_RDONLY|O_CLOEXEC) = 3
+17947 close(3 <unfinished ...>
+17946 read(3,  <unfinished ...>
+17947 <... close resumed>)              = 0
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC <unfinished ...>
+17946 <... read resumed>"\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+17947 <... openat resumed>)             = -1 ENOENT (No such file or directory)
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
+17947 close(3)                          = 0
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+17947 close(3)                          = 0
+17946 <... openat resumed>)             = 3
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 read(3,  <unfinished ...>
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC <unfinished ...>
+17946 <... read resumed>"\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0"..., 832) = 832
+17947 <... openat resumed>)             = 3
+17947 close(3)                          = 0
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17947 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+17947 close(3)                          = 0
+17946 close(3)                          = 0
+17947 read(0,  <unfinished ...>
+17946 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3
+17946 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/proc/filesystems", O_RDONLY|O_CLOEXEC) = 3
+17946 read(3, "nodev\tsysfs\nnodev\ttmpfs\nnodev\tpr"..., 1024) = 423
+17946 read(3, "", 1024)                 = 0
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3
+17946 read(3, "# Locale name alias data base.\n#"..., 4096) = 2996
+17946 read(3, "", 4096)                 = 0
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+17946 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, ".", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+17946 close(4)                          = 0
+17946 close(4)                          = 0
+17946 openat(AT_FDCWD, "/etc/nsswitch.conf", O_RDONLY|O_CLOEXEC) = 4
+17946 read(4, "# /etc/nsswitch.conf\n#\n# Example"..., 4096) = 494
+17946 read(4, "", 4096)                 = 0
+17946 close(4)                          = 0
+17946 openat(AT_FDCWD, "/etc/passwd", O_RDONLY|O_CLOEXEC) = 4
+17946 read(4, "root:x:0:0:root:/root:/bin/bash\n"..., 4096) = 1115
+17946 close(4)                          = 0
+17946 close(4)                          = 0
+17946 close(4)                          = 0
+17946 openat(AT_FDCWD, "/etc/group", O_RDONLY|O_CLOEXEC) = 4
+17946 read(4, "root:x:0:\ndaemon:x:1:\nbin:x:2:\ns"..., 4096) = 802
+17946 close(4)                          = 0
+17946 close(3)                          = 0
+17946 openat(AT_FDCWD, "/etc/localtime", O_RDONLY|O_CLOEXEC) = 3
+17946 read(3, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 4096) = 114
+17946 read(3, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 4096) = 60
+17946 close(3)                          = 0
+17946 write(1, "total 272\n-rw-rw-rw- 1 codespace"..., 1668) = 1668
+17947 <... read resumed>"total 272\n-rw-rw-rw- 1 codespace"..., 16320) = 1668
+17946 close(1)                          = 0
+17947 read(0,  <unfinished ...>
+17946 close(2)                          = 0
+17947 <... read resumed>"", 16320)      = 0
+17946 exit_group(0)                     = ?
+17946 +++ exited with 0 +++
+17947 write(1, "26\n", 3 <unfinished ...>
+17859 <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 17946
+17859 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=17946, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+17947 <... write resumed>)              = 3
+17859 wait4(17947,  <unfinished ...>
+17947 close(0)                          = 0
+17947 close(1)                          = 0
+17947 close(2)                          = 0
+17947 exit_group(0)                     = ?
+17947 +++ exited with 0 +++
+17859 <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 17947
+17859 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=17947, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+17859 write(1, "myshell> ", 9)          = 9
+17859 read(0, 0x63c9d5a2b730, 1024)     = ? ERESTARTSYS (To be restarted if SA_RESTART is set)
+17859 --- SIGINT {si_signo=SIGINT, si_code=SI_KERNEL} ---
+17859 read(0, "exit\n", 1024)           = 5
+17859 exit_group(0)                     = ?
+17859 +++ exited with 0 +++
