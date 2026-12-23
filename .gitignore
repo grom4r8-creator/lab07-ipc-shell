@@ -16,3 +16,4 @@
 /labs/lab07-ipc-shell/core
 /labs/lab07-ipc-shell/core.*
 /labs/lab07-ipc-shell/trace.txt
+*.strace

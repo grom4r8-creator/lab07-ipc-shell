@@ -24,14 +24,18 @@ int main(void)
     }
 
     if (pid == 0) {
-        /* Child process: intentionally keeps write end open */
+        /* Child process: closes its unused write end */
         close(pipe_fd[1]);
 
         printf("Child: write end closed, waiting for data...\n");
         fflush(stdout);
 
         char buffer[64];
-        ssize_t bytes_read = read(pipe_fd[0], buffer, sizeof(buffer));
+        ssize_t bytes_read;
+
+        while ((bytes_read = read(pipe_fd[0], buffer, sizeof(buffer))) > 0) {
+            printf("Child: read %zd bytes.\n", bytes_read);
+        }
 
         if (bytes_read == -1) {
             perror("child read");
@@ -39,11 +43,8 @@ int main(void)
             _exit(EXIT_FAILURE);
         }
 
-        if (bytes_read == 0) {
-            printf("Child: EOF received.\n");
-        } else {
-            printf("Child: read %zd bytes.\n", bytes_read);
-        }
+        printf("Child: EOF received.\n");
+        fflush(stdout);
 
         close(pipe_fd[0]);
         _exit(EXIT_SUCCESS);
